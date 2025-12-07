@@ -22,7 +22,7 @@ Sie können das Snipping Tool auf folgende Arten öffnen:
 * Tastenkombination (Windows 11): **Windows + Shift + S**
 * Über das Startmenü → Zubehör
 
-![alt](url)
+![alt](https://github.com/KimScheffler/technical-writing-portfolio/blob/main/Snipping%20Tool%20UI.jpg)
 
 ## Fehlerbehebung
 |**Problem**|**Mögliche Ursache**|**Lösung** |
