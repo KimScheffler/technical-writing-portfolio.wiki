@@ -4,6 +4,13 @@ _(Windows 10/11)_
 
 ***
 
+# Inhaltsverzeichnis
+
+1. [Einstieg: Was Sie vorab wissen müssen](#1-einstieg-was-sie-vorab-wissen-müssen)
+
+
+***
+
 
 Das Snipping Tool ist ein integriertes Windows-Werkzeug, mit dem Anwender Bildschirmfotos und Bildschirmvideos erstellen, bearbeiten und weitergeben können.
 
@@ -30,6 +37,16 @@ Sie können das Snipping Tool auf folgende Arten öffnen:
 |**Aufnahme startet nicht**|Falscher Modus ausgewählt|Prüfen, ob der Bildschirmfoto- oder Bildschirmvideo-Modus aktiv ist.|
 |**Verzögerung greift nicht**|UI-Elemente werden zu spät oder falsch vorbereitet|Verzögerungszeit erhöhen und Aufnahme erneut durchführen.|
 |**Text wird nicht erkannt**|Niedrige Bildqualität oder kleiner Schriftgrad|Bildschirmfoto mit höherem Kontrast oder größerem Bereich erstellen.|
+
+## Hilfreiches YouTube-Tutorial
+
+<div align="left">
+<a href="https://www.youtube.com/watch?v=tF48865V7os"> 
+		<img src="https://img.youtube.com/vi/Z- tF48865V7os/0.jpg" style="width:100%;"> 
+	</a> 
+</div>
+
+
 
 
 
