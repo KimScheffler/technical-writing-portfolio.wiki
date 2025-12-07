@@ -42,7 +42,7 @@ Sie können das Snipping Tool auf folgende Arten öffnen:
 
 <div align="left">
 <a href="https://www.youtube.com/watch?v=tF48865V7os"> 
-		<img src="https://img.youtube.com/vi/Z-tF48865V7os/0.jpg" style="width:100%;"> 
+		<img src="https://img.youtube.com/vi/tF48865V7os/0.jpg" style="width:100%;"> 
 	</a> 
 </div>
 
