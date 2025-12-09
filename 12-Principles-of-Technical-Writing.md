@@ -1,0 +1,1 @@
+![alt](https://github.com/KimScheffler/technical-writing-portfolio/blob/main/Snipping%20Tool%20UI.jpg)
